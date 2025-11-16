@@ -1,0 +1,189 @@
+/*
+ * Estilos CSS para TriNova Bionics
+ * Estética: Futurista, suave y con toques de neón (rojo/azul).
+ */
+
+:root {
+    --color-dark-bg: #0d0d1a; /* Fondo muy oscuro, casi negro-azul */
+    --color-text-light: #f0f0f5; /* Texto principal claro */
+    --color-neon-blue: #00e0ff; /* Neon Azul */
+    --color-neon-red: #ff3366; /* Neon Rojo/Magenta */
+    --color-card-bg: #1c1c36; /* Fondo de tarjetas */
+    --color-separator: #3a3a5e;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--color-dark-bg);
+    color: var(--color-text-light);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--color-card-bg);
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 2px solid var(--color-neon-blue);
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.logo {
+    width: 60px; /* Tamaño del logo */
+    filter: drop-shadow(0 0 5px var(--color-neon-red)); /* Efecto neon */
+    margin-right: 15px;
+}
+
+h1 {
+    font-size: 2.8em;
+    color: var(--color-text-light);
+    letter-spacing: 5px;
+    text-shadow: 0 0 10px var(--color-neon-blue); /* Sombra de texto biónico */
+}
+
+.tagline {
+    font-size: 1.2em;
+    color: var(--color-neon-red);
+    font-style: italic;
+}
+
+/* --- Estilos de Contenido --- */
+
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: var(--color-card-bg);
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 224, 255, 0.15); /* Sombra suave de neón */
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 25px rgba(0, 224, 255, 0.3);
+}
+
+h2 {
+    font-size: 2em;
+    color: var(--color-neon-blue);
+    border-bottom: 2px dashed var(--color-separator);
+    padding-bottom: 10px;
+    margin-top: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h3 {
+    color: var(--color-neon-red);
+    margin-top: 25px;
+}
+
+/* Estilo para la misión */
+.mission {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: var(--color-neon-red);
+    padding: 10px 0;
+}
+
+/* --- Listas y Tablas --- */
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li {
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"><path fill="%2300e0ff" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>') no-repeat left center;
+    background-size: 16px;
+    padding-left: 25px;
+    margin-bottom: 10px;
+}
+
+.user-profile-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px; /* Espaciado entre filas */
+}
+
+.user-profile-table th, .user-profile-table td {
+    padding: 15px;
+    text-align: left;
+    border-radius: 5px;
+}
+
+.user-profile-table th {
+    background-color: var(--color-separator);
+    color: var(--color-neon-blue);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.user-profile-table td {
+    background-color: rgba(30, 30, 50, 0.7); /* Fondo más suave para las celdas */
+    border-left: 3px solid var(--color-neon-red);
+}
+
+/* --- Galería de Imágenes --- */
+
+.image-gallery {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.image-gallery figure {
+    margin: 0;
+    width: 30%; /* Para 3 imágenes en línea */
+    min-width: 250px;
+    text-align: center;
+}
+
+.image-gallery img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid var(--color-neon-blue);
+    box-shadow: 0 0 8px var(--color-neon-blue);
+    transition: all 0.3s ease;
+}
+
+.image-gallery img:hover {
+    transform: scale(1.03);
+    border-color: var(--color-neon-red);
+    box-shadow: 0 0 15px var(--color-neon-red);
+}
+
+figcaption {
+    color: #aaa;
+    margin-top: 10px;
+    font-size: 0.9em;
+    font-style: italic;
+}
+
+/* --- Footer --- */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 2px solid var(--color-separator);
+    color: #888;
+    font-size: 0.85em;
+}
